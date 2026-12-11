@@ -23,7 +23,7 @@ for _bundle_name, _bundle_source in _BUNDLED_SOURCES.items():
 
 
 # app.py — original Streamlit entry point
-"""실행: python -m streamlit run app.py"""
+# 실행: python -m streamlit run app.py
 from dataclasses import replace
 from datetime import datetime, timedelta, time
 from html import escape
